@@ -1,4 +1,4 @@
-# Simple Graphics Framework - Home Page
+# Home Page
 
 Welcome to the RG13-simple-graphics-framework wiki!
 
